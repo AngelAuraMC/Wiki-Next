@@ -16,6 +16,7 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			components: {
 				Footer: './src/components/Footer.astro',
+				SocialIcons: './src/components/HeaderLinks.astro',
 			},
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/AngelAuraMC' }],
 			sidebar: [
