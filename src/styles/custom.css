@@ -42,7 +42,7 @@
 :root[data-theme='light'] {
 	--sl-color-accent-low: #e7caf8;
 	--sl-color-accent: #931dca;
-	--sl-color-accent-high: #931dca;
+	--sl-color-accent-high: #b96be6;
 	--sl-color-white: #181818;
 	--sl-color-gray-1: #272727;
 	--sl-color-gray-2: #383838;
@@ -57,4 +57,21 @@
 .site-footer {
 	width: 100%;
 	text-align: center;
+}
+
+@media (max-width: 49.999rem) {
+	#starlight__sidebar .sidebar-content {
+		min-height: 0;
+	}
+
+	#starlight__sidebar sl-sidebar-state-persist {
+		display: block;
+		flex: 1 1 auto;
+		min-height: 0;
+		overflow-y: auto;
+	}
+
+	#starlight__sidebar .sidebar-content > div:last-child {
+		flex-shrink: 0;
+	}
 }

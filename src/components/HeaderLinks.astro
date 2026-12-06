@@ -1,0 +1,21 @@
+---
+import DefaultSocialIcons from '@astrojs/starlight/components/SocialIcons.astro';
+---
+
+<a class="header-button" href="/guides/recentupdates/">Recent updates</a>
+<DefaultSocialIcons />
+
+<style>
+	.header-button {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.5rem;
+		padding: 0.5rem 0.9rem;
+		border-radius: 999px;
+		background: var(--sl-color-accent-high);
+		color: #000;
+		font-size: var(--sl-text-base);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+</style>
