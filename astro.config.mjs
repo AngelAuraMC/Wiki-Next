@@ -24,15 +24,19 @@ export default defineConfig({
 					label: 'Overview',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{ label: 'About Amethyst', slug: 'guides/about-amethyst' }, { label: 'A note from crystall1nedev about legality', slug: 'guides/legal-note'}, { label: 'Feedback and bugs', slug: 'guides/feedback-and-bugs'}, { label: 'Contribute', slug: 'guides/contribute'}
+						{ label: 'About Amethyst', slug: 'guides/about-amethyst' },
+						{ label: 'A note from crystall1nedev about legality', slug: 'guides/legal-note'},
+						{ label: 'Feedback and bugs', slug: 'guides/feedback-and-bugs'},
+						{ label: 'Contribute', slug: 'guides/contribute'}
 					],
-				},
+				}, 
 				{
 					label: 'Getting started',
 					items: [
 						// Each item here is one entry in the navigation menu.
 						{ label: 'Landing page', slug: 'guides/landing' },
-						{ label: 'Installing Amethyst', slug: 'guides/installing' }, { label: 'Migrating from PojavLauncher', slug: 'guides/pojavlauncher' 
+						{ label: 'Installing Amethyst', slug: 'guides/installing' },
+						{ label: 'Migrating from PojavLauncher', slug: 'guides/pojavlauncher' 
 							
 						}
 					],
