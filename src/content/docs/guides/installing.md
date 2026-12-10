@@ -7,10 +7,12 @@ description: How to install Amethyst
 ## iOS
 Instructions for installing Amethyst on Apple devices.
 
-::: details Sideloading (TrollStore)
+<details>
+<summary>Sideloading (TrollStore)</summary>
+  
 We recommend TrollStore for all users if possible. This method enables automatic JIT, more memory allocation, and non-revoking installs. Note: Modern iOS versions and devices do not support TrollStore; refer to the version listing [here](https://ios.cfw.guide/installing-trollstore/). If your device/iOS version doesn't support TrollStore, go to the "Sideloading" section instead.
 
-Note: **Enable URL Schemes in TrollStore settings: TrollStore -> Settings -> Scroll Down -> Enable URLScheme > Rebuild Icons Cache**
+Note: **Enable URL Schemes in TrollStore settings: TrollStore → Settings → Scroll Down → Enable URLScheme → Rebuild Icons Cache**
 
 1. Follow these steps to install [TrollStore](https://ios.cfw.guide/installing-trollstore/).
  
@@ -19,9 +21,11 @@ Note: **Enable URL Schemes in TrollStore settings: TrollStore -> Settings -> Scr
 3. Locate where the .ipa was downloaded, tap the Share icon, and choose TrollStore in the list of options available.
 
 You can now enjoy Minecraft: Java Edition on your iDevice!  Expect to encounter bugs!
-:::
+</details>
 
-::: details Sideloading
+<details>
+<summary>Sideloading</summary>
+  
 **Requires an active Apple Account that has signed into the [Apple Developer Program](https://developer.apple.com/account).**
 
 Amethyst supports being sideloaded with the on-device sideloaders AltStore Classic and SideStore. Instructions for using AltStore Classic are below — for other options, refer to their documentation.
@@ -35,4 +39,4 @@ Sadly, installing Amethyst is not the end for jailed iOS devices. To play Minecr
 2. Open StikDebug and follow any setup instructions.
 3. Launch Amethyst, sign in, then select "Play". StikDebug will open, and JIT will be enabled automatically.
 
-:::
+</details>
