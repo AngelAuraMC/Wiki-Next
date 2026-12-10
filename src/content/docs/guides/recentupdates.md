@@ -2,7 +2,7 @@
 title: Recent updates
 description: Recent updates of Amethyst
 ---
-
+# Android
 ## 1.1.7 (31st July 2026)
 
 New Features:
@@ -302,3 +302,7 @@ Resolver changes
 
 - Modified ResConfHack to read resolv data from the Java property
 - Added auto-unpacking of premade resolv.conf and setting the Java property (Now SRV resolving should work on Java 17 by default)
+
+# iOS
+## 1.0-beta
+You're helping to shape our future while we work to build a release. Nightly builds can be found [here](https://github.com/AngelAuraMC/Amethyst-iOS/actions/workflows/development.yml?query=event%3Apush+branch%3Amain) (requires a GitHub account).
