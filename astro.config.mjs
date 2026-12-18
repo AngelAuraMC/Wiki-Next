@@ -34,14 +34,14 @@ export default defineConfig({
 					label: 'Getting started',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{label: 'Signing in', slug: 'guides/landing'},
-						{label: 'Customizing on-screen controls', slug: 'guides/landing'},
-						{label: 'Installing java', slug: 'guides/landing'},
-						{label: 'Creating an instance', slug: 'guides/landing'},
-						{label: 'Downloading mods', slug: 'guides/landing'},
-						{label: 'Downloading modpacks', slug: 'guides/landing'},
 						{label: 'Landing page', slug: 'guides/landing'},
 						{label: 'Installing Amethyst', slug: 'guides/installing'},
+						{label: 'Signing in', slug: 'guides/signing-in'},
+						{label: 'Customizing on-screen controls', slug: 'guides/controls'},
+						{label: 'Creating an instance', slug: 'guides/instance'},
+						{label: 'Downloading mods', slug: 'guides/downloading-mods'},
+						{label: 'Downloading modpacks', slug: 'guides/downloading-modpacks'},
+						{label: 'Installing java', slug: 'guides/java'},
 						{label: 'Migrating from PojavLauncher', slug: 'guides/pojavlauncher'}
 					],
 				},
@@ -49,12 +49,12 @@ export default defineConfig({
 					label: 'Going further',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{label: 'Optimizing the game', slug: 'guides/legal-note' },
-						{label: 'Problematic mods and common fixes', slug: 'guides/legal-note'},
-						{label: 'Supported shaders', slug: 'guides/feedback-and-bugs'},
-						{label: 'Controler support', slug: 'guides/feedback-and-bugs'},
-						{label: 'Adding custom java arguments', slug: 'guides/feedback-and-bugs'},
-						{label: 'Partnerships and promotions', slug: 'guides/contribute'}
+						{label: 'Optimizing the game', slug: 'guides/optimizing-the-game' },
+						{label: 'Problematic mods and common fixes', slug: 'guides/problematic-mods-common-fixes'},
+						{label: 'Supported shaders', slug: 'guides/supported-shaders'},
+						{label: 'Controler support', slug: 'guides/controller'},
+						{label: 'Adding custom java arguments', slug: 'guides/java-arguments'},
+						{label: 'Partnerships and promotions', slug: 'guides/partnerships'}
 					],
 				},
 				{
