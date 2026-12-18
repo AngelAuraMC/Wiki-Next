@@ -18,7 +18,12 @@ export default defineConfig({
 				Footer: './src/components/Footer.astro',
 				SocialIcons: './src/components/HeaderLinks.astro',
 			},
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/AngelAuraMC'}],
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/AngelAuraMC' },
+				{ icon: 'discord', label: 'Discord', href: 'https://discord.angelauramc.dev' },
+				{ icon: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@AngelAuraMC' },
+				{ icon: 'blueSky', label: 'Bluesky', href: 'https://bsky.app/profile/angelauramc.dev' },
+			],
 			sidebar: [
 				{
 					label: 'Overview',
