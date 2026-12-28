@@ -3,7 +3,6 @@ title: iOS instalation guide
 description: Information on how to install Amethyst on iOS
 ---
 
-## iOS
 Instructions for installing Amethyst on Apple devices.
 
 <details>

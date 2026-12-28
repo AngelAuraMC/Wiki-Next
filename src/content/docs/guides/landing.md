@@ -1,12 +1,8 @@
 ---
-title: Landing page
+title: Welcome to the Amethyst Wiki!
 description: This is a landing page
 ---
 
-# Welcome to the Amethyst Wiki!
-____
-* Get started by [installing Amethyst](../installing)!
+* Get started by installing Amethyst either on [iOS](../ios) or [Android](../android)!
 * Got a question? Check out our [FAQ](../faq/issue1)!
 * Wanna contribute to the project? [Look here](../contribute)
-
-

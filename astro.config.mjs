@@ -41,8 +41,8 @@ export default defineConfig({
 					label: 'Installing Amethyst',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{label: 'iOS', slug: 'guides/ios'},
-						{label: 'Android', slug: 'guides/android'}
+						{label: 'Amethyst for iOS', slug: 'guides/ios'},
+						{label: 'Amethyst for Android', slug: 'guides/android'}
 					],
 				},
 				{
@@ -50,9 +50,9 @@ export default defineConfig({
 					items: [
 						// Each item here is one entry in the navigation menu.
 						{label: 'Signing in', slug: 'guides/signing-in'},
-						{label: 'Home screen', slug: 'guides/home-screen'},
 						{label: 'Customising on-screen buttons', slug: 'guides/customising-on-screen-buttons'},
-						{label: 'Creating and managing instances', slug: 'guides/instance'}
+						{label: 'Creating and managing instances', slug: 'guides/instance'},
+						{label: 'Settings', slug: 'guides/settings'}
 					],
 				},
 				{
@@ -61,10 +61,8 @@ export default defineConfig({
 						// Each item here is one entry in the navigation menu.
 						{label: 'Downloading mods and modpacks', slug: 'guides/modding'},
 						{label: 'Mod compatibility', slug: 'guides/mod-compatibility'},
-						{label: 'Resource packs and worlds', slug: 'guides/resource-packs-and-worlds'},
-						{label: 'Shaders', slug: 'guides/shaders'},
-						{label: 'Controllers', slug: 'guides/controllers'},
-
+						{label: 'Shader compatibility', slug: 'guides/shaders'},
+						{label: 'Resource packs and worlds', slug: 'guides/resource-packs-and-worlds'}
 					],
 				},
 				{
