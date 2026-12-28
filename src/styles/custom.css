@@ -74,4 +74,32 @@
 	#starlight__sidebar .sidebar-content > div:last-child {
 		flex-shrink: 0;
 	}
+
+	#starlight__sidebar .mobile-preferences > .social-icons {
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.5rem;
+		margin-inline-end: 0;
+		min-width: 0;
+	}
+
+	#starlight__sidebar .mobile-preferences > .social-icons::before {
+		content: '';
+		flex: 0 0 100%;
+		height: 0;
+		order: 1;
+	}
+
+	#starlight__sidebar .mobile-preferences > .social-icons > a:not(.header-button) {
+		align-items: center;
+		flex: 0 0 3.5rem;
+		height: 3.5rem;
+		justify-content: center;
+		order: 2;
+	}
+
+	#starlight__sidebar .mobile-preferences > .social-icons > a:not(.header-button) svg {
+		height: 1.5rem;
+		width: 1.5rem;
+	}
 }

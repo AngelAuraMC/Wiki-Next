@@ -29,19 +29,40 @@ export default defineConfig({
 					label: 'Overview',
 					items: [
 						// Each item here is one entry in the navigation menu.
+						{label: 'About AAMC', slug: 'guides/about-aamc'},
 						{label: 'About Amethyst', slug: 'guides/about-amethyst'},
 						{label: 'A note from crystall1nedev about legality', slug: 'guides/legal-note'},
 						{label: 'Feedback and bugs', slug: 'guides/feedback-and-bugs'},
-						{label: 'Contribute', slug: 'guides/contribute'}
+						{label: 'Contribute', slug: 'guides/contribute'},
+						{label: 'Landing page', slug: 'guides/landing'}
 					],
 				}, 
 				{
-					label: 'Getting started',
+					label: 'Installing Amethyst',
 					items: [
 						// Each item here is one entry in the navigation menu.
-						{label: 'Landing page', slug: 'guides/landing'},
-						{label: 'Installing Amethyst', slug: 'guides/installing'},
-						{label: 'Migrating from PojavLauncher', slug: 'guides/pojavlauncher'}
+						{label: 'Amethyst for iOS', slug: 'guides/ios'},
+						{label: 'Amethyst for Android', slug: 'guides/android'}
+					],
+				},
+				{
+					label: 'UI and navigation',
+					items: [
+						// Each item here is one entry in the navigation menu.
+						{label: 'Signing in', slug: 'guides/signing-in'},
+						{label: 'Customising on-screen buttons', slug: 'guides/customising-on-screen-buttons'},
+						{label: 'Creating and managing instances', slug: 'guides/instance'},
+						{label: 'Settings', slug: 'guides/settings'}
+					],
+				},
+				{
+					label: 'Modding',
+					items: [
+						// Each item here is one entry in the navigation menu.
+						{label: 'Downloading mods and modpacks', slug: 'guides/modding'},
+						{label: 'Mod compatibility', slug: 'guides/mod-compatibility'},
+						{label: 'Shader compatibility', slug: 'guides/shaders'},
+						{label: 'Resource packs and worlds', slug: 'guides/resource-packs-and-worlds'}
 					],
 				},
 				{

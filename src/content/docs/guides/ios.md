@@ -1,10 +1,8 @@
 ---
-title: Installing Amethyst
-description: How to install Amethyst
+title: iOS instalation guide
+description: Information on how to install Amethyst on iOS
 ---
-<!-- Insert Amethyst rewrite Android installing guide -->
 
-## iOS
 Instructions for installing Amethyst on Apple devices.
 
 <details>
@@ -20,7 +18,7 @@ Note: **Enable URL Schemes in TrollStore settings: TrollStore → Settings → S
 
 3. Locate where the .ipa was downloaded, tap the Share icon, and choose TrollStore in the list of options available.
 
-You can now enjoy Minecraft: Java Edition on your iDevice!  Expect to encounter bugs!
+You can now enjoy Minecraft: Java Edition on your idevice! Expect to encounter bugs!
 </details>
 
 <details>
